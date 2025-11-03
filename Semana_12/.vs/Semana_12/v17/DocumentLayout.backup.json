@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\semana_12\\Semana_12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85825356-34DB-46D7-9129-1345740D1BE2}|..\\ejer_03\\ejer_03.csproj|c:\\users\\upn\\desktop\\semana_12\\ejer_03\\clasemetodos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85825356-34DB-46D7-9129-1345740D1BE2}|..\\ejer_03\\ejer_03.csproj|c:\\users\\upn\\desktop\\semana_12\\ejer_03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E35179E-1395-48EE-818E-D144C9955F2D}|..\\Semana_12_ejer02\\Semana_12_ejer02.csproj|c:\\users\\upn\\desktop\\semana_12\\semana_12_ejer02\\clasemetodos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD83E1FB-25A1-4134-8EA0-19A109A164B7}|Semana_12.csproj|c:\\users\\upn\\desktop\\semana_12\\semana_12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD83E1FB-25A1-4134-8EA0-19A109A164B7}|Semana_12.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD83E1FB-25A1-4134-8EA0-19A109A164B7}|Semana_12.csproj|c:\\users\\upn\\desktop\\semana_12\\semana_12\\clasearreglos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD83E1FB-25A1-4134-8EA0-19A109A164B7}|Semana_12.csproj|solutionrelative:clasearreglos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E35179E-1395-48EE-818E-D144C9955F2D}|..\\Semana_12_ejer02\\Semana_12_ejer02.csproj|c:\\users\\upn\\desktop\\semana_12\\semana_12_ejer02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClaseMetodos.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana_12\\ejer_03\\ClaseMetodos.cs",
+              "RelativeDocumentMoniker": "..\\ejer_03\\ClaseMetodos.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana_12\\ejer_03\\ClaseMetodos.cs",
+              "RelativeToolTip": "..\\ejer_03\\ClaseMetodos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:09:22.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana_12\\ejer_03\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ejer_03\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana_12\\ejer_03\\Program.cs",
+              "RelativeToolTip": "..\\ejer_03\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:08:25.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClaseMetodos.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana_12\\Semana_12_ejer02\\ClaseMetodos.cs",
+              "RelativeDocumentMoniker": "..\\Semana_12_ejer02\\ClaseMetodos.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana_12\\Semana_12_ejer02\\ClaseMetodos.cs",
+              "RelativeToolTip": "..\\Semana_12_ejer02\\ClaseMetodos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T15:03:24.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana_12\\Semana_12_ejer02\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Semana_12_ejer02\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana_12\\Semana_12_ejer02\\Program.cs",
+              "RelativeToolTip": "..\\Semana_12_ejer02\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:59:25.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClaseArreglos.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana_12\\Semana_12\\ClaseArreglos.cs",
+              "RelativeDocumentMoniker": "ClaseArreglos.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana_12\\Semana_12\\ClaseArreglos.cs",
+              "RelativeToolTip": "ClaseArreglos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:22:18.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana_12\\Semana_12\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana_12\\Semana_12\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:17:11.635Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
